@@ -1,0 +1,128 @@
+.bg-whykgy {
+  background-image: url("https://i.pinimg.com/736x/67/8c/dd/678cdd3411649b4e822f2a6aae12787d.jpg") !important;
+  background-size: cover;
+  background-position: center;
+}
+.bg-sector-header {
+  background-image: url("https://i.pinimg.com/736x/67/8c/dd/678cdd3411649b4e822f2a6aae12787d.jpg") !important;
+  background-size: cover;
+  background-position: center;
+}
+.table-w1 {
+  width: 34%;
+}
+
+.table-w2 {
+  width: 22%;
+}
+.section.value-info-section {
+  padding: 60px 0;
+}
+
+.section-item {
+  background: #f7f7f7;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+  height: 100%;
+  justify-content: center;
+  align-items: center;
+}
+
+.section-item .title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.section-item .value {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #8a817c;
+  text-align: center;
+}
+
+.market-info-text {
+  font-size: 0.9rem;
+  color: #666;
+  margin-top: 10px;
+  text-align: center;
+}
+.sectors-items-center {
+  justify-items: center;
+}
+.sector-image {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.sector-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: relative;
+  z-index: 2; /* Görsel önde */
+}
+
+.sector-red-block {
+  position: absolute;
+  width: 60%;
+  height: 20%;
+  background-color: #8a817c;
+  bottom: -10%;
+  right: 0;
+  z-index: 1; /* Kırmızı blok altta */
+}
+.sector-text {
+  padding-left: 15%;
+}
+.left-red-block {
+  position: absolute;
+  width: 60%;
+  height: 120%;
+  background-color: #463f3a;
+  bottom: -10%;
+
+  left: 0;
+  z-index: 1; /* Kırmızı blok altta */
+}
+.company-card-border {
+  height: 3px;
+  background-color: #463f3a;
+  margin-top: 12px;
+
+  width: 100%;
+}
+.comp-card-bg {
+  position: relative;
+  padding-left: 10px; /* Resim genişliği 64px + biraz boşluk */
+  background-color: #f9f9f9; /* sadece görünürlük için */
+  min-height: 150px; /* Kart yüksekliği için */
+  padding-top: 2px;
+}
+
+.card-img-comp {
+  width: 100px;
+  height: 100px;
+  top: -20px; /* Resmi biraz aşağı kaydır */
+  left: 16px; /* Soldan boşluk */
+
+  object-fit: cover;
+}
+.card-text-area {
+  padding-left: 120px; /* 64px img genişliği + 16px boşluk */
+}
+.shadow-img {
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.25);
+}
+
+.btn-sector {
+  background-color: #d6ccc2 !important;
+}
+
+.custom-bg {
+  background-image: url("https://i.pinimg.com/736x/67/8c/dd/678cdd3411649b4e822f2a6aae12787d.jpg");
+  background-size: cover;
+}

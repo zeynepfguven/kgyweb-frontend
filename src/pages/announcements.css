@@ -1,0 +1,107 @@
+.inactive-tab {
+  background-color: white;
+  color: #333;
+  border: none;
+  border-bottom: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.inactive-tab:hover {
+  background-color: #f0f0f0;
+  border-bottom: 2px solid #ccc;
+}
+
+.active-tab {
+  background-color: #666666;
+  color: white;
+  border: none;
+  border-bottom: 3px solid #212529;
+  font-weight: bold;
+}
+
+.content-box {
+  background-color: #f8f9fa;
+  padding: 20px;
+
+  border: 1px solid #dee2e6;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  transition: all 0.3s ease-in-out;
+}
+
+.related-section {
+  margin-top: 40px;
+  margin-bottom: 40px;
+  background-color: #f5f5f5;
+  padding: 30px 0;
+}
+
+.related-section-title {
+  text-align: center;
+  font-size: 20px;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.related-btn-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+  margin: 0;
+}
+
+.related-btn-list .list-item {
+  margin: 0;
+}
+
+.btn-addon-custom {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid #ddd;
+  background-color: #fff;
+  padding: 8px 16px; /* Küçültüldü */
+  min-width: 180px; /* Genişlik biraz azaldı */
+  text-decoration: none;
+  font-weight: 500;
+  color: #333;
+  border-radius: 25px;
+  transition: all 0.3s ease;
+  font-size: 14px;
+}
+
+.btn-addon-custom:hover {
+  background-color: #e6e6e6;
+  border-color: #bbb;
+  color: #000;
+}
+
+.custom-margin-left {
+  margin-left: 100px;
+}
+.border-line {
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 8px;
+}
+.custom-tab-button {
+  border: none;
+  background: transparent;
+  padding: 0.75rem 1rem;
+  text-align: left;
+  width: 100%;
+  border-bottom: 1px solid #ddd;
+  font-weight: 500;
+  color: #333;
+}
+
+.custom-tab-button.active-tab {
+  font-weight: bold;
+  color: #468faf; /* Örnek aktif renk */
+}
+
+.custom-tab-button:focus {
+  outline: none;
+  background: none;
+}

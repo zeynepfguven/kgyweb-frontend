@@ -1,0 +1,11 @@
+a.btn-gray {
+    background-color:#0a0908; 
+    opacity:0.7;
+    color: white !important;
+  }
+  
+  a.btn-gray:hover {
+    background-color:transparent; 
+    border: 1px solid white;
+    opacity:0.7;
+  }

@@ -1,0 +1,92 @@
+   
+  
+  .dropdown:hover .dropdown-menu {
+    display: block;
+    border: none;
+  }
+  
+  .dropdown-menu {
+    top: 100%;
+    margin-top: 0; 
+    padding-top: 0; 
+  }
+  .nav-item.dropdown {
+    padding-bottom: 0;
+  }
+a {
+    color: #0a0908;
+    text-decoration: none;
+  }
+  
+  a:hover {
+    color:rgb(148, 142, 136);
+  }
+  
+  .nav-link, .dropdown-item, .txt-category {
+    color: #0a0908 !important;
+    font-weight: 700;
+    text-decoration: none;
+    transition: color 0.3s ease;
+  }
+  
+  .nav-link:hover,
+  .dropdown-item:hover,
+  .txt-category:hover {
+    color:rgb(148, 142, 136)    !important;
+  }
+
+.btn i {
+    color: #0a0908;
+    transition: color 0.3s ease;
+  }
+  
+  .btn:hover i {
+    color:rgb(148, 142, 136);
+  }
+  .menu-size{
+    width: 100vw;
+    max-width: 100%;
+    min-width: 100vw;
+    transform: translateX(-33%); 
+    left:0;
+  }
+  .menu-size-y{
+    width: 100vw;
+    max-width: 100%;
+    min-width: 100vw;
+    transform: translateX(-47%); 
+  }
+  .menu-size-f{
+    width: 100vw;
+    max-width: 100%;
+    min-width: 100vw;
+    transform: translateX(-39%); 
+  }
+  
+  
+  .mega-menu-position{
+    background-size: cover;
+    background-position: center;
+    height: 100%;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+  }
+  .bg-mega-menu{
+background-color: rgba(255, 255, 255, 0.8);
+    border: none;
+  }
+
+ .bg-image-card {
+  height: 100%;
+ background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: white;
+  text-decoration: none;
+  border-radius: 0.25rem; 
+  overflow: hidden;
+  display: block;
+}
+ 
